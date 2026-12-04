@@ -1,0 +1,11 @@
+{
+    "name": "app/php-auth-system",
+    "description": "Authentication system built with Core PHP",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/"
+        }
+    },
+    "require": {}
+}
