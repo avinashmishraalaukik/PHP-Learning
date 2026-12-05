@@ -1,0 +1,10 @@
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # If the requested file or folder actually exists (like CSS, JS, images), serve it directly
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+
+    # Otherwise, send every request to index.php (Front Controller)
+    RewriteRule ^ index.php [QSA,L]
+</IfModule>
